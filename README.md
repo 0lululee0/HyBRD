@@ -4,7 +4,7 @@ Paper Title: Disentangling Reasoning from User Beliefs: Towards Belief Robustnes
 
 ## Full Paper
 
-[Download the full paper (including all appendices)](AAAI27_fullpaper.pdf)
+[Download the full paper (including all appendices)](AAAI2027_fullpaper.pdf)
 
 ## Code
 
